@@ -1,5 +1,7 @@
 # Payload CMS Flutter SDK
 
+> **Beta:** This SDK is published for testing, and its API may change between versions. Please report problems and feedback in [GitHub issues](https://github.com/eddo81/PayloadCMS.Flutter.SDK/issues). This library is not affiliated with the official Payload CMS project.
+
 A lightweight, type-safe Flutter SDK for interacting with the [Payload CMS](https://payloadcms.com/) REST API. This library handles HTTP communication, authentication, query construction, and response parsing. Requires Flutter 3.24 or later.
 
 ## Features

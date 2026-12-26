@@ -1,7 +1,7 @@
 name: payload_cms_flutter_sdk
-description: A typed Flutter REST client for the Payload CMS API.
-version: 0.0.1
-publish_to: none
+description: "Beta: a typed Flutter REST client for the Payload CMS API. Published for testing and feedback."
+version: 0.1.0-beta.1
+repository: https://github.com/eddo81/PayloadCMS.Flutter.SDK
 
 environment:
   sdk: ^3.5.0
