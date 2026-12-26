@@ -171,13 +171,13 @@ Future<DocumentDTO> create({required String slug, required Map<String, Object?> 
 ```dart
 final data = <String, Object?>{
     'title': 'Hello World',
-    'content': 'My first post.',
+    'summary': 'My first post.',
 };
 
 final DocumentDTO document = await sdk.create(slug: 'posts', data: data);
 
 // document.id   — 'abc123'
-// document.json — Map containing id, title, content, etc.
+// document.json — Map containing id, title, summary, etc.
 ```
 
 #### File Uploads
@@ -1439,10 +1439,10 @@ class BlogPost
 {
     final String? id;
     final String? title;
-    final String? content;
+    final String? summary;
     final DateTime? publicationDate;
 
-    BlogPost({this.id, this.title, this.content, this.publicationDate});
+    BlogPost({this.id, this.title, this.summary, this.publicationDate});
 
     factory BlogPost.fromJson(Map<String, Object?> json)
     {
@@ -1451,7 +1451,7 @@ class BlogPost
         return BlogPost(
             id: json['id']?.toString(),
             title: json['title'] as String?,
-            content: json['content'] as String?,
+            summary: json['summary'] as String?,
             publicationDate: publishedAt == null ? null : DateTime.parse(publishedAt),
         );
     }
