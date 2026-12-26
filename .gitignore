@@ -1,0 +1,6 @@
+.dart_tool/
+pubspec.lock
+
+# Internal documents, as in the C# project
+CLAUDE.md
+.claude/

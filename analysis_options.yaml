@@ -1,0 +1,6 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  errors:
+    # @internal is expected under lib/src only. Here it marks members of the public classes in lib/public.
+    invalid_internal_annotation: ignore

@@ -1,0 +1,23 @@
+# Remove the line below if you want to inherit .editorconfig settings from higher directories
+root = true
+
+# All files
+[*]
+charset = utf-8
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Markdown: two trailing spaces are a line break
+[*.md]
+trim_trailing_whitespace = false
+
+# Project and JSON files
+[*.{yaml,json}]
+indent_size = 2
+
+# Dart files
+[*.dart]
+indent_size = 4
+tab_width = 4
+max_line_length = off
